@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+}
+
+.container {
+    width: 1100px;
+    margin: 0 auto;
+}
+
+.site-header {
+    padding: 19px o;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header-right-part {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.header-navbar {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.header-navbar>a {
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 28px;
+    letter-spacing: 0px;
+    color: #22343D;
+}
+
+.header-social-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.sign-up-btn {
+    padding: 10px 23px;
+    border-radius: 4px;
+    border: 1px solid #173A56;
+    background-color: transparent;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    color: #22343D;
+}
+
+.sign-in-btn {
+    padding: 10px 23px;
+    border-radius: 4px;
+    border: 1px solid #02897A;
+    background-color: #02897A;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    color: white;
+}
+
+.made-btn {
+    width: 32px;
+    height: 32px;
+    background-color: #F3F3F3;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+}
+
+.section-hero {
+    padding: 25px 0 114px;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.hero-content-wrapper {
+    width: 458px;
+}
+
+.hero-content-wrapper>h2 {
+    margin-bottom: 18px;
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 60px;
+    letter-spacing: 0px;
+    color: #22343D;
+}
+
+.hero-content-wrapper>p {
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0px;
+    margin-bottom: 45px;
+    color: #22343D;
+}
+
+.hero-section-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.hero-section-wrapper>button {
+    padding: 15px 41px;
+    border-radius: 3px;
+    background-color: #02897A;
+    border: none;
+    color: white;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0px;
+}
+
+.hero-section-wrapper #download {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 0;
+    padding: 15px 41px;
+    border-radius: 3px;
+    background-color: transparent;
+    border: none;
+    color: #02897A;
+    font-family: Poppins;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    text-decoration: underline;
+    text-decoration-style: solid;
+    text-decoration-thickness: 0%;
+
+
+}
